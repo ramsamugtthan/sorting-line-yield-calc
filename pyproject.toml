@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sorting-line-yield-calc"
+version = "1.0.0"
+description = "Compute mass balance, resin recovery yield, and reject rates across sorting line stages."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.scripts]
+sorting-line-yield-calc = "sort_yield:main"
